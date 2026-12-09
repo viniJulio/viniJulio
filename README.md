@@ -14,9 +14,9 @@ Nas horas livres: fotografia, futebol, acampamento, videogame e uma boa série. 
 
 ## Projetos em destaque
 
+- **MonitoraMi**: SaaS de alertas de vagas em agendamentos consulares italianos, com painel do assinante, área administrativa e notificações (Python, código privado)
 - **[Paola Tattoo & Piercing](https://github.com/viniJulio/Paola---tattoo)**: site de um estúdio de tatuagem e piercing, com portfólio, serviços e agenda com painel administrativo (Flask, SQLite, HTML, CSS e JavaScript)
 - **[Studio Lisora](https://github.com/viniJulio/Lisora)**: site imersivo de um estúdio de peças em impressão 3D (React, TypeScript, Three.js e GSAP)
-- **[Coldigo](https://github.com/viniJulio/Coldigo)**: ferramenta web de análise gráfica de candles para day trade, com projeção e backtest (JavaScript, sem dependências)
 - **[Afterlife](https://github.com/viniJulio/Afterlife)**: projeto em equipe em que fui líder e ajudei a arquitetar a aplicação (Vue, PHP, MySQL, Nginx e Docker)
 
 ## Tecnologias
